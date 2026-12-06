@@ -1,5 +1,0 @@
-value,type,event,technique
-203.0.113.45,ip-dst,Phishing Campaign,T1566 Phishing
-198.51.100.77,ip-dst,Ransomware C2,T1486 Data Encrypted for Impact
-secure-login-update.example,domain,Phishing Campaign,T1566 Phishing
-files-sync-cdn.example,domain,Malware Delivery,T1204 User Execution
