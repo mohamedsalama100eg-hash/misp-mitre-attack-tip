@@ -1,0 +1,6 @@
+index=main sourcetype=fake_proxy
+| lookup misp_iocs.csv value AS dest_ip OUTPUTNEW technique AS t1 event AS e1
+| lookup misp_iocs.csv value AS dest_domain OUTPUTNEW technique AS t2 event AS e2
+| eval mitre_technique=coalesce(t1,t2), misp_event=coalesce(e1,e2)
+| where isnotnull(mitre_technique)
+| table _time src_ip user dest_ip dest_domain misp_event mitre_technique
