@@ -66,4 +66,4 @@ The IOCs and logs are simulated, and MISP data reaches Splunk through an exporte
 
 ## Author
 
-Mohamed
+Mohamed Emad Salama
