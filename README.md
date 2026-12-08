@@ -1,4 +1,4 @@
-Threat Intelligence and Response Using MISP and MITRE ATT&CK
+## Threat Intelligence and Response Using MISP and MITRE ATT&CK
 
 A home-lab project that builds a small Threat Intelligence Platform (TIP) with **MISP**, maps its intelligence to **MITRE ATT&CK**, and integrates it with **Splunk Enterprise** to detect simulated attacks and drive response playbooks.
 
